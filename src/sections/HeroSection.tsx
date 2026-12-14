@@ -16,7 +16,7 @@ export const HeroSection: React.FC = () => {
       style={{ overflowX: 'clip' }}
     >
       {/* Navbar */}
-      <FadeIn delay={0} y={-20} as="nav" className="relative z-20 px-6 md:px-10 pt-6 md:pt-8">
+      <FadeIn immediate delay={0} y={-20} as="nav" className="relative z-20 px-6 md:px-10 pt-6 md:pt-8">
         <ul className="flex items-center justify-between w-full list-none">
           {NAV_LINKS.map((link) => (
             <li key={link.label}>
@@ -32,11 +32,11 @@ export const HeroSection: React.FC = () => {
       </FadeIn>
 
       {/* Hero Heading */}
-      <div className="relative z-20 overflow-hidden px-3 sm:px-6 md:px-10 mt-4 sm:mt-2 md:mt-0 py-1 pointer-events-none">
-        <FadeIn delay={0.15} y={40}>
+      <div className="relative z-20 px-3 sm:px-6 md:px-10 mt-5 sm:mt-3 md:mt-0 py-2 pointer-events-none">
+        <FadeIn immediate delay={0.15} y={30}>
           <h1
             className="hero-heading hero-name font-black uppercase tracking-tight leading-none whitespace-nowrap w-full text-center"
-            style={{ fontSize: 'clamp(1.75rem, 8vw, 150px)' }}
+            style={{ fontSize: 'clamp(1.35rem, 7.6vw, 150px)' }}
           >
             Hi, i&apos;m rajanandinee
           </h1>
@@ -45,7 +45,7 @@ export const HeroSection: React.FC = () => {
 
       {/* The Living Portrait */}
       <div className="hero-portrait-wrap" id="magnetWrap">
-        <FadeIn delay={0.6} y={30}>
+        <FadeIn immediate delay={0.6} y={30}>
           <div
             className="hero-portrait-inner fade-in"
             id="magnetInner"
@@ -88,7 +88,7 @@ export const HeroSection: React.FC = () => {
 
       {/* Bottom Bar */}
       <div className="relative z-20 flex justify-between items-end px-6 md:px-10 pb-7 sm:pb-8 md:pb-10 mt-auto">
-        <FadeIn delay={0.35} y={20}>
+        <FadeIn immediate delay={0.35} y={20}>
           <p
             className="text-[#D7E2EA] font-light uppercase tracking-wide leading-snug max-w-[160px] sm:max-w-[220px] md:max-w-[260px]"
             style={{ fontSize: 'clamp(0.75rem, 1.4vw, 1.5rem)' }}
@@ -97,7 +97,7 @@ export const HeroSection: React.FC = () => {
           </p>
         </FadeIn>
 
-        <FadeIn delay={0.5} y={20}>
+        <FadeIn immediate delay={0.5} y={20}>
           <ContactButton />
         </FadeIn>
       </div>

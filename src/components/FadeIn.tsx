@@ -7,6 +7,7 @@ interface FadeInProps {
   duration?: number;
   x?: number;
   y?: number;
+  immediate?: boolean;
   className?: string;
   style?: React.CSSProperties;
   as?: keyof React.JSX.IntrinsicElements;
@@ -19,19 +20,25 @@ export const FadeIn: React.FC<FadeInProps> = ({
   duration = 0.7,
   x = 0,
   y = 30,
+  immediate = false,
   className = '',
   style,
   as = 'div',
   id,
 }) => {
   const Component = useMemo(() => motion.create(as), [as]);
+  const target = { opacity: 1, x: 0, y: 0 };
 
   return (
     <Component
       id={id}
       initial={{ opacity: 0, x, y }}
-      whileInView={{ opacity: 1, x: 0, y: 0 }}
-      viewport={{ once: true, margin: '50px', amount: 0 }}
+      {...(immediate
+        ? { animate: target }
+        : {
+            whileInView: target,
+            viewport: { once: true, margin: '50px', amount: 0 },
+          })}
       transition={{
         duration,
         delay,

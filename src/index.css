@@ -19,6 +19,7 @@
 }
 
 .hero-heading {
+  color: #BBCCD7;
   background: linear-gradient(180deg, #646973 0%, #BBCCD7 100%);
   -webkit-background-clip: text;
   background-clip: text;
@@ -26,7 +27,7 @@
 }
 
 .hero-name {
-  font-size: clamp(1.75rem, 8vw, 150px);
+  font-size: clamp(1.35rem, 7.6vw, 150px);
 }
 
 /* Hero portrait with magnet */
@@ -35,8 +36,8 @@
   left: 50%;
   transform: translateX(-50%);
   z-index: 10;
-  width: 360px;
-  top: 57%;
+  width: min(88vw, 350px);
+  top: 55%;
   transform: translate(-50%, -50%);
   touch-action: pan-y;
 }
